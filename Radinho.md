@@ -2,4 +2,9 @@
 
 🔗 **Aqui você irá encontrar todas as exports disponíveis no sistema de radinho!**
 
-No momento o sistema não possui nenhuma exports.
+### wortex_radinho
+
+```lua 
+-- Abrir o radio através de outros resources.
+exports['wortex_radinho']:panel_radio(player) -- player, mensagem, tipo (Server-Side)
+```
