@@ -6,5 +6,5 @@
 
 ```lua 
 -- Abrir o radio através de outros resources.
-exports['wortex_radinho']:panel_radio(player) -- player, mensagem, tipo (Server-Side)
+exports['wortex_radinho']:panel_radio(player) -- player (Server-Side)
 ```
